@@ -1,40 +1,78 @@
-### 👋 Olá! Sou Alisson Paixão, Engenheiro de Software.
+# 👋 Olá! Eu sou Alisson Paixão
 
-## <img width="45" alt="about" src="https://raw.github.com/elizarov/elizarov/master/about.png"> Mais sobre mim
+### 💻 Estudante de Engenharia de Software | Desenvolvedor Java
 
-<img align="right" width="300" src="https://i2.wp.com/allhtaccess.info/wp-content/uploads/2018/03/programming.gif?fit=1281%2C716&ssl=1" />
+Sou estudante de Engenharia de Software na UCSal, com foco em desenvolvimento Backend utilizando Java.
 
-```Java
- public class GitHubProfile {
-    private String name = "Alisson Paixão";
-    private String profession = "Engenheiro de Software";
-    private String stack = "Java, Spring Boot, Hibernate, SQL, HTML, CSS, JavaScript";
-    private String linkedin = "https://www.linkedin.com/in/alisson-paix%C3%A3o/";
-    
-    public void displayProfile() {
-        System.out.println("👨‍💻 " + name);
-        System.out.println("🔧 Profession: " + profession);
-        System.out.println("🛠️ Tech Stack: " + stack);
-        System.out.println("🌐 LinkedIn: " + linkedin);
-    }
+Atualmente, estou aprimorando meus conhecimentos em programação orientada a objetos, integração com bancos de dados e desenvolvimento de aplicações.
 
-    public static void main(String[] args) {
-        GitHubProfile profile = new GitHubProfile();
-        profile.displayProfile();
-    }
-}
+Gosto de aprender na prática e transformar conhecimento em projetos reais.
 
 
-👨‍💻 Alisson Paixão
-🔧 Profession: Engenheiro de Software
-🛠️ Tech Stack: | Java | Spring | JPA Hibernate | SQL | HTML | CSS | JavaScript
-🌐 LinkedIn: https://www.linkedin.com/in/alisson-paix%C3%A3o/
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+### Linguagens e desenvolvimento
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Banco de dados
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Ferramentas
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
 
-```
-<br><br>
+---
 
-<div>
-    <a href = "mailto:alissonpx25@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-    <a href="https://www.linkedin.com/in/alisson-paix%C3%A3o-415386235/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+## 🚀 Projetos em destaque
+
+### 🎵 FestivalHulb
+Sistema de gestão de festivais e apresentações musicais, desenvolvido com Java e PostgreSQL. O projeto permite gerenciar festivais, artistas, participantes, ingressos e apresentações.
+
+**Tecnologias:** Java, JDBC e PostgreSQL.
+
+🔗 [Acessar repositório](https://github.com/Alissondev94/FestivalHulb)
+
+---
+
+### 🛒 Sistema de Pedidos
+Projeto desenvolvido em Java para praticar conceitos de programação e lógica.
+
+**Tecnologia:** Java.
+
+---
+
+### 🎮 Memory Game
+Jogo da memória desenvolvido para praticar lógica de programação e JavaScript.
+
+**Tecnologias:** HTML, CSS e JavaScript.
+
+
+---
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Alissondev94&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alissondev94&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </div>
+
+
+---
+
+## 📫 Entre em contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](COLOQUE_AQUI_SEU_LINK_DO_LINKEDIN)
